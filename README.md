@@ -1,1 +1,1 @@
-# micrograd-from-scratch
+# micrograd-from-scratch (For Educational Purposes)
